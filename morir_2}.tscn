@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bw0dnlva4hccj"]
+
+[ext_resource type="Texture2D" uid="uid://c6l8xeaystab2" path="res://Captura de pantalla 2026-12-09 222804.png" id="2_g1s8h"]
+
+[node name="morir1}" type="Popup" unique_id=1103048735]
+oversampling_override = 1.0
+title = "YOU DIE"
+initial_position = 1
+size = Vector2i(468, 268)
+visible = true
+wrap_controls = false
+borderless = false
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1890308859]
+offset_left = 2.0
+offset_top = 3.0
+offset_right = 1302.0
+offset_bottom = 707.0
+texture = ExtResource("2_g1s8h")
+
+[connection signal="close_requested" from="." to="." method="_on_close_requested"]

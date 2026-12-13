@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cchwa53pgu5m3"]
+
+[ext_resource type="Script" uid="uid://baia0ngl8sjtx" path="res://dgagg.gd" id="1_iu67u"]
+[ext_resource type="Texture2D" uid="uid://bm4chnj0yuo8m" path="res://a-detailed-close-up-image-of-a-gray-rat-standing-on-a-black-background-free-png.jpg" id="2_a1kf0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(156, 152)
+
+[node name="son" type="CharacterBody2D" unique_id=1315370385]
+collision_mask = 0
+safe_margin = 0.17
+script = ExtResource("1_iu67u")
+LIFE = null
+
+[node name="ADetailedCloseUpImageOfAGrayRatStandingOnABlackBackgroundFreePng" type="Sprite2D" parent="." unique_id=664372127]
+scale = Vector2(0.4342857, 0.4285714)
+texture = ExtResource("2_a1kf0")
+flip_h = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=493036850]
+shape = SubResource("RectangleShape2D_g4v7s")

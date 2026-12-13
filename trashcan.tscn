@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://b33kg4whpdpmj"]
+
+[ext_resource type="Script" uid="uid://cno46f34srdmy" path="res://rapier_area_2d.gd" id="1_mlex6"]
+[ext_resource type="Texture2D" uid="uid://dxqud0r6tjkes" path="res://Capa 1 (3).png" id="2_pjyj8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(195, 397)
+
+[node name="takenstuff" type="Area2D" unique_id=1225441729]
+collision_layer = 15
+script = ExtResource("1_mlex6")
+metadata/_custom_type_script = "uid://cburu6b4ckehs"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1410101276]
+position = Vector2(-5.5, 24.5)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="Capa1(3)" type="Sprite2D" parent="." unique_id=924789347]
+position = Vector2(9.000004, -2.0000038)
+scale = Vector2(0.105, 0.105)
+texture = ExtResource("2_pjyj8")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

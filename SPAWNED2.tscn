@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://ppki1fchhuc6"]
+
+[ext_resource type="Script" uid="uid://dh87r2s212v6c" path="res://area_2d.gd" id="1_3iiq0"]
+[ext_resource type="Texture2D" uid="uid://dxsb4rlb1f47x" path="res://icon.svg" id="2_k3hgd"]
+[ext_resource type="Texture2D" uid="uid://cgsdj3obn8hxv" path="res://ANIMAYIN/CLAVEa0008.png" id="3_boca1"]
+[ext_resource type="AudioStream" uid="uid://dw3vl7ynywcux" path="res://freesound_community-mouth-bass-102317.mp3" id="4_x8dok"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 67.26812
+
+[node name="Area2D" type="Area2D" unique_id=1540795069]
+scale = Vector2(1.561, 3.633)
+script = ExtResource("1_3iiq0")
+TYPEass = 2
+
+[node name="Icon" type="Sprite2D" parent="." unique_id=109074420]
+position = Vector2(0, 1)
+scale = Vector2(0.939338, 0.37894914)
+texture = ExtResource("2_k3hgd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2079640006]
+scale = Vector2(0.8628277, 0.6586109)
+shape = SubResource("CircleShape2D_g4v7s")
+
+[node name="ClavEa0008" type="Sprite2D" parent="." unique_id=427436683]
+modulate = Color(1, 0, 0, 1)
+position = Vector2(-5.999996, 3)
+scale = Vector2(0.31925675, 0.121531226)
+texture = ExtResource("3_boca1")
+
+[node name="FreesoundCommunityMouthBass102317" type="AudioStreamPlayer2D" parent="." unique_id=712390808]
+position = Vector2(30.700478, 13.289407)
+stream = ExtResource("4_x8dok")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,198 @@
+[gd_scene format=3 uid="uid://dvw5fqucv02dk"]
+
+[ext_resource type="PackedScene" uid="uid://8diufnix00b6" path="res://jonathan.tscn" id="2_g57rn"]
+[ext_resource type="PackedScene" uid="uid://c8amfe42b25vk" path="res://tile_map.tscn" id="2_q76sy"]
+[ext_resource type="Texture2D" uid="uid://cp3djc5rryeco" path="res://COSA.png" id="3_vvpv0"]
+[ext_resource type="AudioStream" uid="uid://duyrht5h7jgsb" path="res://fever dream.mp3" id="4_q76sy"]
+[ext_resource type="PackedScene" uid="uid://cxqwge5rvq7kq" path="res://bro.tscn" id="4_s5yeq"]
+[ext_resource type="Texture2D" uid="uid://5cspya8lhpg4" path="res://Capa 2 (4).png" id="5_54ygu"]
+[ext_resource type="Texture2D" uid="uid://ct0odgauyygko" path="res://ybJDOCj.png" id="5_jyj1l"]
+[ext_resource type="PackedScene" uid="uid://bvybn025qsd5y" path="res://SCENE2.tscn" id="5_su35x"]
+[ext_resource type="PackedScene" uid="uid://dhg2ns7i4xuhh" path="res://BOY.tscn" id="6_1e3tb"]
+[ext_resource type="Texture2D" uid="uid://c0edp0vp4j8d6" path="res://IMG-20261128-WA0000.jpg" id="6_h488a"]
+[ext_resource type="Texture2D" uid="uid://cmojmy3o4m8c0" path="res://Capa 3 (1).png" id="6_qx4dx"]
+[ext_resource type="PackedScene" uid="uid://b33kg4whpdpmj" path="res://trashcan.tscn" id="7_7qgtq"]
+[ext_resource type="PackedScene" uid="uid://b7ocylqin1o8l" path="res://taker.tscn" id="7_8ff84"]
+[ext_resource type="Texture2D" uid="uid://dt6ty4qej3rrs" path="res://a-detailed-close-up-image-of-a-gray-rat-standing-on-a-black-background-free-png.webp" id="7_cap5x"]
+[ext_resource type="PackedScene" uid="uid://ppki1fchhuc6" path="res://SPAWNED2.tscn" id="7_xtyr2"]
+[ext_resource type="PackedScene" uid="uid://cchwa53pgu5m3" path="res://ssss.tscn" id="11_h488a"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wyx2o"]
+texture = ExtResource("3_vvpv0")
+texture_region_size = Vector2i(300, 300)
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-150, -150, 150, -150, 150, 150, -150, 150)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-150, -150, 150, -150, 150, 150, -150, 150)
+0:1/0 = 0
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-150, -150, 150, -150, 150, 150, -150, 150)
+1:1/0 = 0
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-150, -150, 150, -150, 150, 150, -150, 150)
+1:1/0/custom_data_0 = true
+
+[sub_resource type="TileSetScenesCollectionSource" id="TileSetScenesCollectionSource_mehr6"]
+scenes/1/scene = ExtResource("4_s5yeq")
+scenes/2/scene = ExtResource("5_su35x")
+scenes/3/scene = ExtResource("6_1e3tb")
+scenes/5/scene = ExtResource("7_xtyr2")
+
+[sub_resource type="TileSet" id="TileSet_ttj6n"]
+tile_size = Vector2i(300, 300)
+physics_layer_0/collision_layer = 3
+physics_layer_0/collision_mask = 3
+custom_data_layer_0/name = "YASTA"
+custom_data_layer_0/type = 1
+sources/0 = SubResource("TileSetAtlasSource_wyx2o")
+sources/1 = SubResource("TileSetScenesCollectionSource_mehr6")
+
+[node name="LAND" type="Node2D" unique_id=2098114034]
+metadata/DUPE = "dupe"
+
+[node name="jonathan" parent="." unique_id=1944061408 instance=ExtResource("2_g57rn")]
+position = Vector2(-712, 806)
+
+[node name="TileMap" parent="." unique_id=1579176333 instance=ExtResource("2_q76sy")]
+scale = Vector2(0.2, 0.2)
+tile_set = SubResource("TileSet_ttj6n")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2032738160]
+stream = ExtResource("4_q76sy")
+volume_db = -12.806
+pitch_scale = 0.87
+autoplay = true
+parameters/looping = true
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=1670566389]
+scroll_scale = Vector2(0.76, 0.76)
+scroll_offset = Vector2(391, 991)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=1562039439]
+modulate = Color(0.82947975, 0.8294798, 0.82947975, 1)
+z_index = -10
+position = Vector2(-90, 30)
+scale = Vector2(3.03, 3.004)
+texture = ExtResource("5_54ygu")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Parallax2D" unique_id=1720375746]
+modulate = Color(0.82947975, 0.8294798, 0.82947975, 1)
+z_index = -10
+position = Vector2(5490, -30)
+scale = Vector2(3.03, 3.004)
+texture = ExtResource("5_54ygu")
+
+[node name="YbJdoCj" type="Sprite2D" parent="Parallax2D" unique_id=222164055]
+z_index = -4
+position = Vector2(1778, -120)
+texture = ExtResource("5_jyj1l")
+
+[node name="Img20261128Wa0000" type="Sprite2D" parent="Parallax2D" unique_id=1485503106]
+z_index = -6
+position = Vector2(417, 672)
+scale = Vector2(0.21634555, 0.18757945)
+texture = ExtResource("6_h488a")
+
+[node name="ADetailedCloseUpImageOfAGrayRatStandingOnABlackBackgroundFreePng" type="Sprite2D" parent="Parallax2D" unique_id=2073603443]
+z_index = -20
+position = Vector2(411, -721)
+texture = ExtResource("7_cap5x")
+
+[node name="Parallax2D4" type="Parallax2D" parent="." unique_id=970916166]
+scale = Vector2(1.2326472, 1.1878626)
+scroll_scale = Vector2(0.43, 0.43)
+scroll_offset = Vector2(4335, 1285)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D4" unique_id=1816857493]
+modulate = Color(0.41674656, 0.41674662, 0.41674644, 1)
+z_index = -21
+position = Vector2(233.64348, 95.97069)
+scale = Vector2(3.195, 3.169)
+texture = ExtResource("5_54ygu")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Parallax2D4" unique_id=1313618843]
+modulate = Color(0.41674656, 0.41674662, 0.41674644, 1)
+z_index = -21
+position = Vector2(4478.1665, 50.51088)
+scale = Vector2(3.195, 3.169)
+texture = ExtResource("5_54ygu")
+
+[node name="Capa3(1)" type="Sprite2D" parent="." unique_id=1005948121]
+z_index = -3
+position = Vector2(-309.99997, 768)
+scale = Vector2(0.2891037, 0.29901963)
+texture = ExtResource("6_qx4dx")
+
+[node name="taker" parent="." unique_id=144769536 instance=ExtResource("7_8ff84")]
+position = Vector2(7926, 211.00009)
+scale = Vector2(1, 0.937)
+
+[node name="takenstuff" parent="." unique_id=1225441729 instance=ExtResource("7_7qgtq")]
+position = Vector2(-823, 743)
+max = 1
+scene = "res://lamnd.tscn"
+
+[node name="son" parent="." unique_id=1315370385 node_paths=PackedStringArray("main") instance=ExtResource("11_h488a")]
+position = Vector2(10342, -1004)
+main = NodePath("../jonathan")
+
+[node name="Label" type="Label" parent="." unique_id=1948784823]
+offset_left = -519.0
+offset_top = 617.0
+offset_right = -161.0
+offset_bottom = 640.0
+text = "you can climb these guys with the \"space\" bar 
+                       I
+                       i 
+                      v"
+
+[node name="Parallax2D2" type="Parallax2D" parent="." unique_id=1576170159]
+scroll_scale = Vector2(0.76, 0.76)
+scroll_offset = Vector2(391, 991)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D2" unique_id=267299565]
+modulate = Color(0.82947975, 0.8294798, 0.82947975, 1)
+z_index = -10
+position = Vector2(-90, 30)
+scale = Vector2(3.03, 3.004)
+texture = ExtResource("5_54ygu")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Parallax2D2" unique_id=1628381923]
+modulate = Color(0.82947975, 0.8294798, 0.82947975, 1)
+z_index = -10
+position = Vector2(5490, -30)
+scale = Vector2(3.03, 3.004)
+texture = ExtResource("5_54ygu")
+
+[node name="YbJdoCj" type="Sprite2D" parent="Parallax2D2" unique_id=1148181758]
+z_index = -4
+position = Vector2(1778, -120)
+texture = ExtResource("5_jyj1l")
+
+[node name="Img20261128Wa0000" type="Sprite2D" parent="Parallax2D2" unique_id=470508679]
+z_index = -6
+position = Vector2(417, 672)
+scale = Vector2(0.21634555, 0.18757945)
+texture = ExtResource("6_h488a")
+
+[node name="ADetailedCloseUpImageOfAGrayRatStandingOnABlackBackgroundFreePng" type="Sprite2D" parent="Parallax2D2" unique_id=251451780]
+z_index = -20
+position = Vector2(411, -721)
+texture = ExtResource("7_cap5x")
+
+[node name="Parallax2D5" type="Parallax2D" parent="." unique_id=1840899706]
+scale = Vector2(1.2326472, 1.1878626)
+scroll_scale = Vector2(0.43, 0.43)
+scroll_offset = Vector2(4335, 1285)
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D5" unique_id=765372542]
+modulate = Color(0.41674656, 0.41674662, 0.41674644, 1)
+z_index = -21
+position = Vector2(233.64348, 95.97069)
+scale = Vector2(3.195, 3.169)
+texture = ExtResource("5_54ygu")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Parallax2D5" unique_id=1154584425]
+modulate = Color(0.41674656, 0.41674662, 0.41674644, 1)
+z_index = -21
+position = Vector2(4478.1665, 50.51088)
+scale = Vector2(3.195, 3.169)
+texture = ExtResource("5_54ygu")

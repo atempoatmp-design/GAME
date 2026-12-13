@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bssd0w34vunlu"]
+
+[ext_resource type="Script" uid="uid://t38lwp7mrkur" path="res://control.gd" id="1_3b2b5"]
+[ext_resource type="Texture2D" uid="uid://dt2i2i3loo43y" path="res://actyakt nice.png" id="2_g6l6n"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_g4v7s"]
+line_spacing = 3.36
+font_size = 44
+shadow_size = 11
+shadow_color = Color(0, 0, 0, 0.3137255)
+shadow_offset = Vector2(4.365, 1)
+
+[node name="Control" type="Control" unique_id=2117556700]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+script = ExtResource("1_3b2b5")
+metadata/_edit_use_anchors_ = true
+
+[node name="Control" type="Control" parent="." unique_id=663299463]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="Control" unique_id=344235327]
+layout_mode = 0
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("2_g6l6n")
+
+[node name="Label" type="Label" parent="Control" unique_id=756710500]
+layout_mode = 0
+offset_right = 137.0
+offset_bottom = 130.0
+text = "0 
+GUYS"
+label_settings = SubResource("LabelSettings_g4v7s")
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://dxvq72ink7wwk"]
+
+[ext_resource type="Texture2D" uid="uid://bm4chnj0yuo8m" path="res://a-detailed-close-up-image-of-a-gray-rat-standing-on-a-black-background-free-png.jpg" id="1_1g08m"]
+[ext_resource type="Script" uid="uid://covdt2vmammdh" path="res://start_screen.gd" id="1_3krwk"]
+[ext_resource type="AudioStream" uid="uid://cfdu6wlequjqy" path="res://space.mp3" id="3_oy2mr"]
+[ext_resource type="Texture2D" uid="uid://5cspya8lhpg4" path="res://Capa 2 (4).png" id="4_oy2mr"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_g4v7s"]
+font_size = 32
+font_color = Color(2.6471912e-06, 0.89499754, 0.21501052, 1)
+outline_size = 5
+outline_color = Color(1, 0, 0, 1)
+
+[node name="Control" type="Control" unique_id=754029108]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_3krwk")
+
+[node name="Label" type="Label" parent="." unique_id=863904591]
+layout_mode = 0
+offset_right = 1170.0
+offset_bottom = 270.0
+text = "PIK-AWESOM 
+videogame about 
+cool guys its like 
+THE THE 
+videogame WOW 
+for atractive people 
+cool gae play it"
+label_settings = SubResource("LabelSettings_g4v7s")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=781575332]
+layout_mode = 0
+offset_left = 210.0
+offset_top = 390.0
+offset_right = 338.0
+offset_bottom = 421.0
+scale = Vector2(4.6309447, 1.7200011)
+text = "start cool game"
+
+[node name="Button2" type="Button" parent="." unique_id=1419003723]
+layout_mode = 0
+offset_left = 210.0
+offset_top = 510.0
+offset_right = 338.0
+offset_bottom = 541.0
+scale = Vector2(4.6309447, 1.7200011)
+text = "close bad game"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=688866827]
+layout_mode = 0
+offset_left = -150.0
+offset_top = 450.0
+offset_right = 200.0
+offset_bottom = 800.0
+texture = ExtResource("1_1g08m")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=214340839]
+stream = ExtResource("3_oy2mr")
+volume_db = -8.925
+autoplay = true
+parameters/looping = true
+
+[node name="Capa2(4)" type="Sprite2D" parent="." unique_id=959230623]
+z_index = -42
+position = Vector2(150, 510)
+texture = ExtResource("4_oy2mr")
+
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_down" from="Button2" to="." method="_on_button_2_button_down"]

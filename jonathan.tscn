@@ -1,0 +1,160 @@
+[gd_scene format=3 uid="uid://8diufnix00b6"]
+
+[ext_resource type="Script" uid="uid://5tq2ip77dyxj" path="res://character_body_2d.gd" id="1_57q0t"]
+[ext_resource type="Texture2D" uid="uid://cxlhwq5wpae1e" path="res://ANIMAYIN/CLAVEa0000.png" id="2_0lpp0"]
+[ext_resource type="Texture2D" uid="uid://diergb5jrok77" path="res://ANIMAYIN/CLAVEa0001.png" id="3_q8gew"]
+[ext_resource type="Texture2D" uid="uid://dn0pscg456akx" path="res://ANIMAYIN/CLAVEa0002.png" id="4_66aog"]
+[ext_resource type="Texture2D" uid="uid://bve2rdnvv2u5y" path="res://ANIMAYIN/CLAVEa0012.png" id="5_gox3s"]
+[ext_resource type="Texture2D" uid="uid://rod5gserimtc" path="res://ANIMAYIN/CLAVEa0013.png" id="6_o6syl"]
+[ext_resource type="Texture2D" uid="uid://cytrubtr6h81x" path="res://ANIMAYIN/CLAVEa0014.png" id="7_57p5b"]
+[ext_resource type="Texture2D" uid="uid://bsvsknbdhbtsk" path="res://ANIMAYIN/CLAVEa0015.png" id="8_l5eco"]
+[ext_resource type="Texture2D" uid="uid://dj7cefpcubf2g" path="res://ANIMAYIN/CLAVEa0016.png" id="9_ywh62"]
+[ext_resource type="Texture2D" uid="uid://cgsdj3obn8hxv" path="res://ANIMAYIN/CLAVEa0008.png" id="10_7koye"]
+[ext_resource type="Texture2D" uid="uid://cocu4lp0pyoj0" path="res://ANIMAYIN/CLAVEa0009.png" id="11_alssd"]
+[ext_resource type="Texture2D" uid="uid://nodud55rhcem" path="res://ANIMAYIN/CLAVEa0010.png" id="12_o8s4u"]
+[ext_resource type="Texture2D" uid="uid://b6cld2ofsr1o2" path="res://ANIMAYIN/CLAVEa0003.png" id="13_qjtbu"]
+[ext_resource type="Texture2D" uid="uid://cxhukkbj1821h" path="res://ANIMAYIN/CLAVEa0004.png" id="14_bijgn"]
+[ext_resource type="Texture2D" uid="uid://cgrq67m7wqol3" path="res://ANIMAYIN/CLAVEa0005.png" id="15_ua8xi"]
+[ext_resource type="Texture2D" uid="uid://c7b60t1brww5v" path="res://ANIMAYIN/CLAVEa0006.png" id="16_2ncol"]
+[ext_resource type="Texture2D" uid="uid://dxxr111q6gpbn" path="res://ANIMAYIN/CLAVEa0007.png" id="17_6odhx"]
+[ext_resource type="PackedScene" uid="uid://bssd0w34vunlu" path="res://UI.tscn" id="18_q8gew"]
+[ext_resource type="Script" uid="uid://cburu6b4ckehs" path="res://addons/godot-rapier2d/custom_nodes/rapier_area_2d.gd" id="19_66aog"]
+[ext_resource type="PackedScene" uid="uid://bw0dnlva4hccj" path="res://morir_2}.tscn" id="19_gox3s"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g4v7s"]
+radius = 24.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5vkh5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_0lpp0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_q8gew")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_66aog")
+}],
+"loop": 1,
+"name": &"STILL",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_gox3s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_o6syl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_57p5b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_l5eco")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ywh62")
+}],
+"loop": 1,
+"name": &"UP",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_7koye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_alssd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_o8s4u")
+}],
+"loop": 1,
+"name": &"jump",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_qjtbu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_bijgn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ua8xi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2ncol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_6odhx")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 14.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_57qmd"]
+radius = 30.066593
+
+[node name="jonathan" type="CharacterBody2D" unique_id=1944061408]
+script = ExtResource("1_57q0t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1094686529]
+position = Vector2(-7, -3)
+shape = SubResource("CircleShape2D_g4v7s")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1740788973]
+zoom = Vector2(1.165, 1.165)
+position_smoothing_enabled = true
+drag_horizontal_enabled = true
+
+[node name="Node2D" type="Node2D" parent="." unique_id=397625392]
+position = Vector2(-11, -64)
+
+[node name="GUY FINDER" type="RayCast2D" parent="." unique_id=1563626262]
+position = Vector2(-8, 25)
+target_position = Vector2(0, -59)
+collision_mask = 4
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=51843404]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1557970117]
+z_index = 1
+position = Vector2(-8, -1)
+scale = Vector2(0.11089852, 0.10621192)
+sprite_frames = SubResource("SpriteFrames_5vkh5")
+animation = &"UP"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2074610997]
+
+[node name="Control" parent="CanvasLayer" unique_id=2117556700 instance=ExtResource("18_q8gew")]
+
+[node name="morir1}" parent="CanvasLayer" unique_id=1156580377 instance=ExtResource("19_gox3s")]
+visible = false
+
+[node name="RapierArea2D" type="Area2D" parent="." unique_id=58371798]
+collision_layer = 6
+collision_mask = 6
+script = ExtResource("19_66aog")
+metadata/_custom_type_script = "uid://cburu6b4ckehs"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RapierArea2D" unique_id=702649046]
+position = Vector2(-8, -3)
+shape = SubResource("CircleShape2D_57qmd")
+
+[node name="ZSS" type="Area2D" parent="." unique_id=1240642666]
+script = ExtResource("19_66aog")
+metadata/_custom_type_script = "uid://cburu6b4ckehs"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ZSS" unique_id=1839011528]
+position = Vector2(-8, -3)
+shape = SubResource("CircleShape2D_57qmd")
+
+[connection signal="close_requested" from="CanvasLayer/morir1}" to="." method="_on_morir_1_close_requested"]
+[connection signal="body_entered" from="RapierArea2D" to="." method="_on_rapier_area_2d_body_entered"]
+[connection signal="body_shape_entered" from="RapierArea2D" to="." method="_on_rapier_area_2d_body_shape_entered"]
+[connection signal="body_entered" from="ZSS" to="." method="_on_zss_body_entered"]
+[connection signal="body_entered" from="ZSS" to="." method="_on_rapier_area_2d_body_entered"]
+[connection signal="body_shape_entered" from="ZSS" to="." method="_on_rapier_area_2d_body_shape_entered"]

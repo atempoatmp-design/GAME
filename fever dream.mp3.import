@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://duyrht5h7jgsb"
+path="res://.godot/imported/fever dream.mp3-538927a16d1f8cf247fcabba3d6088be.mp3str"
+
+[deps]
+
+source_file="res://fever dream.mp3"
+dest_files=["res://.godot/imported/fever dream.mp3-538927a16d1f8cf247fcabba3d6088be.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

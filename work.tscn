@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://w5g256pdvude"]
+
+[ext_resource type="Script" uid="uid://p2s00cju82i8" path="res://sf.gd" id="1_o61vr"]
+
+[node name="wokr}" type="Control" unique_id=218681353]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_o61vr")
+
+[node name="Label" type="Label" parent="." unique_id=1347575840]
+layout_mode = 0
+offset_right = 1233.0
+offset_bottom = 683.0
+scale = Vector2(2.6549168, 1.5873181)
+text = "im in your walls
+
+
+
+YOU WIN"

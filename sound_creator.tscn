@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://5mas8va0ucge"]
+
+[ext_resource type="AudioStream" uid="uid://dw3vl7ynywcux" path="res://freesound_community-mouth-bass-102317.mp3" id="1_3b2iu"]
+[ext_resource type="Script" uid="uid://but3gppj5lxda" path="res://sound_creator.gd" id="1_do7by"]
+
+[node name="SOUND CREATOR" type="AudioStreamPlayer2D" unique_id=352439379]
+stream = ExtResource("1_3b2iu")
+script = ExtResource("1_do7by")
+
+[node name="Node2D" type="Node2D" parent="." unique_id=324549500]
+
+[connection signal="finished" from="." to="." method="_on_finished"]

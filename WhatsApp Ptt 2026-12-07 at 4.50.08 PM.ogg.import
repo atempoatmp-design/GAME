@@ -1,0 +1,18 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://pndxxhq2oxyu"
+valid=false
+
+[deps]
+
+source_file="res://WhatsApp Ptt 2026-12-07 at 4.50.08 PM.ogg"
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
